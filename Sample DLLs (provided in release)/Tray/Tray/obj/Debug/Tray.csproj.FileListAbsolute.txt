@@ -1,0 +1,9 @@
+C:\Users\NITRO\source\repos\Clock\Clock\bin\Debug\Tray.dll
+C:\Users\NITRO\source\repos\Clock\Clock\bin\Debug\Tray.pdb
+C:\Users\NITRO\source\repos\Clock\Clock\bin\Debug\OpenUVIK.exe
+C:\Users\NITRO\source\repos\Clock\Clock\bin\Debug\OpenUVIK.pdb
+C:\Users\NITRO\source\repos\Clock\Clock\bin\Debug\OpenUVIK.exe.config
+C:\Users\NITRO\source\repos\Clock\Clock\obj\Debug\Tray.csproj.CoreCompileInputs.cache
+C:\Users\NITRO\source\repos\Clock\Clock\obj\Debug\Tray.csproj.CopyComplete
+C:\Users\NITRO\source\repos\Clock\Clock\obj\Debug\Tray.dll
+C:\Users\NITRO\source\repos\Clock\Clock\obj\Debug\Tray.pdb

@@ -1,0 +1,10 @@
+C:\Users\NITRO\source\repos\StartButton\StartButton\bin\Debug\StartButton.dll
+C:\Users\NITRO\source\repos\StartButton\StartButton\bin\Debug\StartButton.pdb
+C:\Users\NITRO\source\repos\StartButton\StartButton\bin\Debug\OpenUVIK.exe
+C:\Users\NITRO\source\repos\StartButton\StartButton\bin\Debug\OpenUVIK.pdb
+C:\Users\NITRO\source\repos\StartButton\StartButton\bin\Debug\OpenUVIK.exe.config
+C:\Users\NITRO\source\repos\StartButton\StartButton\obj\Debug\StartButton.csproj.AssemblyReference.cache
+C:\Users\NITRO\source\repos\StartButton\StartButton\obj\Debug\StartButton.csproj.CoreCompileInputs.cache
+C:\Users\NITRO\source\repos\StartButton\StartButton\obj\Debug\StartButton.csproj.CopyComplete
+C:\Users\NITRO\source\repos\StartButton\StartButton\obj\Debug\StartButton.dll
+C:\Users\NITRO\source\repos\StartButton\StartButton\obj\Debug\StartButton.pdb

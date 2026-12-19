@@ -1,0 +1,9 @@
+C:\Users\NITRO\source\repos\RunningPrograms\RunningPrograms\bin\Debug\RunningPrograms.dll
+C:\Users\NITRO\source\repos\RunningPrograms\RunningPrograms\bin\Debug\RunningPrograms.pdb
+C:\Users\NITRO\source\repos\RunningPrograms\RunningPrograms\bin\Debug\OpenUVIK.exe
+C:\Users\NITRO\source\repos\RunningPrograms\RunningPrograms\bin\Debug\OpenUVIK.pdb
+C:\Users\NITRO\source\repos\RunningPrograms\RunningPrograms\bin\Debug\OpenUVIK.exe.config
+C:\Users\NITRO\source\repos\RunningPrograms\RunningPrograms\obj\Debug\RunningPrograms.csproj.CoreCompileInputs.cache
+C:\Users\NITRO\source\repos\RunningPrograms\RunningPrograms\obj\Debug\RunningPrograms.csproj.CopyComplete
+C:\Users\NITRO\source\repos\RunningPrograms\RunningPrograms\obj\Debug\RunningPrograms.dll
+C:\Users\NITRO\source\repos\RunningPrograms\RunningPrograms\obj\Debug\RunningPrograms.pdb
