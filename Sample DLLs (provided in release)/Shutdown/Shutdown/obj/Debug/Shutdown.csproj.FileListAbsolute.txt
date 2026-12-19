@@ -1,0 +1,13 @@
+C:\Users\NITRO\source\repos\Shutdown\Shutdown\bin\Debug\Shutdown.dll
+C:\Users\NITRO\source\repos\Shutdown\Shutdown\bin\Debug\Shutdown.pdb
+C:\Users\NITRO\source\repos\Shutdown\Shutdown\bin\Debug\OpenUVIK.exe
+C:\Users\NITRO\source\repos\Shutdown\Shutdown\bin\Debug\OpenUVIK.pdb
+C:\Users\NITRO\source\repos\Shutdown\Shutdown\bin\Debug\OpenUVIK.exe.config
+C:\Users\NITRO\source\repos\Shutdown\Shutdown\obj\Debug\Shutdown.Opitons.resources
+C:\Users\NITRO\source\repos\Shutdown\Shutdown\obj\Debug\Shutdown.Shutdown.resources
+C:\Users\NITRO\source\repos\Shutdown\Shutdown\obj\Debug\Shutdown.csproj.GenerateResource.cache
+C:\Users\NITRO\source\repos\Shutdown\Shutdown\obj\Debug\Shutdown.csproj.CoreCompileInputs.cache
+C:\Users\NITRO\source\repos\Shutdown\Shutdown\obj\Debug\Shutdown.csproj.CopyComplete
+C:\Users\NITRO\source\repos\Shutdown\Shutdown\obj\Debug\Shutdown.dll
+C:\Users\NITRO\source\repos\Shutdown\Shutdown\obj\Debug\Shutdown.pdb
+C:\Users\NITRO\source\repos\Shutdown\Shutdown\obj\Debug\Shutdown.csproj.AssemblyReference.cache

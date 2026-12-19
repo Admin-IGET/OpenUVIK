@@ -1,0 +1,12 @@
+C:\Users\NITRO\source\repos\StartMenu\StartMenu\bin\Debug\Start.dll
+C:\Users\NITRO\source\repos\StartMenu\StartMenu\bin\Debug\Start.pdb
+C:\Users\NITRO\source\repos\StartMenu\StartMenu\bin\Debug\OpenUVIK.exe
+C:\Users\NITRO\source\repos\StartMenu\StartMenu\bin\Debug\OpenUVIK.pdb
+C:\Users\NITRO\source\repos\StartMenu\StartMenu\bin\Debug\OpenUVIK.exe.config
+C:\Users\NITRO\source\repos\StartMenu\StartMenu\obj\Debug\Start.Properties.Resources.resources
+C:\Users\NITRO\source\repos\StartMenu\StartMenu\obj\Debug\StartMenu.StartMenu.resources
+C:\Users\NITRO\source\repos\StartMenu\StartMenu\obj\Debug\StartMenu.csproj.GenerateResource.cache
+C:\Users\NITRO\source\repos\StartMenu\StartMenu\obj\Debug\StartMenu.csproj.CoreCompileInputs.cache
+C:\Users\NITRO\source\repos\StartMenu\StartMenu\obj\Debug\StartMenu.csproj.CopyComplete
+C:\Users\NITRO\source\repos\StartMenu\StartMenu\obj\Debug\Start.dll
+C:\Users\NITRO\source\repos\StartMenu\StartMenu\obj\Debug\Start.pdb
