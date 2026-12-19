@@ -1,0 +1,13 @@
+C:\Users\NITRO\source\repos\Desktop\Desktop\bin\Debug\Desktop.dll
+C:\Users\NITRO\source\repos\Desktop\Desktop\bin\Debug\Desktop.pdb
+C:\Users\NITRO\source\repos\Desktop\Desktop\bin\Debug\OpenUVIK.exe
+C:\Users\NITRO\source\repos\Desktop\Desktop\bin\Debug\OpenUVIK.pdb
+C:\Users\NITRO\source\repos\Desktop\Desktop\bin\Debug\OpenUVIK.exe.config
+C:\Users\NITRO\source\repos\Desktop\Desktop\obj\Debug\Desktop.csproj.AssemblyReference.cache
+C:\Users\NITRO\source\repos\Desktop\Desktop\obj\Debug\Desktop.ChangeTheBackgroundLayout.resources
+C:\Users\NITRO\source\repos\Desktop\Desktop\obj\Debug\Desktop.DeksIcon.resources
+C:\Users\NITRO\source\repos\Desktop\Desktop\obj\Debug\Desktop.csproj.GenerateResource.cache
+C:\Users\NITRO\source\repos\Desktop\Desktop\obj\Debug\Desktop.csproj.CoreCompileInputs.cache
+C:\Users\NITRO\source\repos\Desktop\Desktop\obj\Debug\Desktop.csproj.CopyComplete
+C:\Users\NITRO\source\repos\Desktop\Desktop\obj\Debug\Desktop.dll
+C:\Users\NITRO\source\repos\Desktop\Desktop\obj\Debug\Desktop.pdb
