@@ -15,11 +15,11 @@ namespace Example
     {
         public string PlugName
         {
-            get { return "ExampleThing"; } // Is the plugin name that other DLLs can access using Program.Plugins.OpenForm(/* name here */).
+            get { return "ExampleThing"; } // is the plugin name that then other DLLs can access using Program.Plugins.OpenForm(/*name here*/);
         }
 
-        public static bool DontStartAutomatically = true; // If true, the constructor will not run at program startup.
-        public static bool IsOpenableProgram = false; // If true, its name will be added to the list returned by Program.Plugins.GetOpenablePrograms().
+        public static bool DontStartAutomatically = true; // If true will not run the constructor at program startup
+        public static bool IsOpenableProgram = false; // If true its name will be added to the list that Program.Plugins.GetOpenablePrograms() returns.
 
         public Example()
         {
