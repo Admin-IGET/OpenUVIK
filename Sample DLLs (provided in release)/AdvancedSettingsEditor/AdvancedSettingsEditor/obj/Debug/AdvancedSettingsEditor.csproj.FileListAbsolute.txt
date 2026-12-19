@@ -1,0 +1,12 @@
+C:\Users\NITRO\source\repos\AdvancedSettingsEditor\AdvancedSettingsEditor\bin\Debug\AdvancedSettingsEditor.dll
+C:\Users\NITRO\source\repos\AdvancedSettingsEditor\AdvancedSettingsEditor\bin\Debug\AdvancedSettingsEditor.pdb
+C:\Users\NITRO\source\repos\AdvancedSettingsEditor\AdvancedSettingsEditor\bin\Debug\OpenUVIK.exe
+C:\Users\NITRO\source\repos\AdvancedSettingsEditor\AdvancedSettingsEditor\bin\Debug\OpenUVIK.pdb
+C:\Users\NITRO\source\repos\AdvancedSettingsEditor\AdvancedSettingsEditor\bin\Debug\OpenUVIK.exe.config
+C:\Users\NITRO\source\repos\AdvancedSettingsEditor\AdvancedSettingsEditor\obj\Debug\AdvancedSettingsEditor.csproj.AssemblyReference.cache
+C:\Users\NITRO\source\repos\AdvancedSettingsEditor\AdvancedSettingsEditor\obj\Debug\AdvancedSettingsEditor.AdvancedSettingsEditor.resources
+C:\Users\NITRO\source\repos\AdvancedSettingsEditor\AdvancedSettingsEditor\obj\Debug\AdvancedSettingsEditor.csproj.GenerateResource.cache
+C:\Users\NITRO\source\repos\AdvancedSettingsEditor\AdvancedSettingsEditor\obj\Debug\AdvancedSettingsEditor.csproj.CoreCompileInputs.cache
+C:\Users\NITRO\source\repos\AdvancedSettingsEditor\AdvancedSettingsEditor\obj\Debug\AdvancedSettingsEditor.csproj.CopyComplete
+C:\Users\NITRO\source\repos\AdvancedSettingsEditor\AdvancedSettingsEditor\obj\Debug\AdvancedSettingsEditor.dll
+C:\Users\NITRO\source\repos\AdvancedSettingsEditor\AdvancedSettingsEditor\obj\Debug\AdvancedSettingsEditor.pdb

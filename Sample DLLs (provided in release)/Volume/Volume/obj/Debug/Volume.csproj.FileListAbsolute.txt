@@ -1,0 +1,15 @@
+C:\Users\NITRO\source\repos\Volume\Volume\bin\Debug\Volume.dll
+C:\Users\NITRO\source\repos\Volume\Volume\bin\Debug\Volume.pdb
+C:\Users\NITRO\source\repos\Volume\Volume\bin\Debug\NAudio.dll
+C:\Users\NITRO\source\repos\Volume\Volume\bin\Debug\OpenUVIK.exe
+C:\Users\NITRO\source\repos\Volume\Volume\bin\Debug\NAudio.xml
+C:\Users\NITRO\source\repos\Volume\Volume\bin\Debug\OpenUVIK.pdb
+C:\Users\NITRO\source\repos\Volume\Volume\bin\Debug\OpenUVIK.exe.config
+C:\Users\NITRO\source\repos\Volume\Volume\obj\Debug\Volume.csproj.AssemblyReference.cache
+C:\Users\NITRO\source\repos\Volume\Volume\obj\Debug\Volume.CHANGEVOLUM.resources
+C:\Users\NITRO\source\repos\Volume\Volume\obj\Debug\Volume.Properties.Resources.resources
+C:\Users\NITRO\source\repos\Volume\Volume\obj\Debug\Volume.csproj.GenerateResource.cache
+C:\Users\NITRO\source\repos\Volume\Volume\obj\Debug\Volume.csproj.CoreCompileInputs.cache
+C:\Users\NITRO\source\repos\Volume\Volume\obj\Debug\Volume.csproj.CopyComplete
+C:\Users\NITRO\source\repos\Volume\Volume\obj\Debug\Volume.dll
+C:\Users\NITRO\source\repos\Volume\Volume\obj\Debug\Volume.pdb

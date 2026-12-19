@@ -1,0 +1,10 @@
+C:\Users\NITRO\source\repos\TaskbarEnhancer\TaskbarEnhancer\bin\Debug\TaskbarEnhancer.dll
+C:\Users\NITRO\source\repos\TaskbarEnhancer\TaskbarEnhancer\bin\Debug\TaskbarEnhancer.pdb
+C:\Users\NITRO\source\repos\TaskbarEnhancer\TaskbarEnhancer\bin\Debug\OpenUVIK.exe
+C:\Users\NITRO\source\repos\TaskbarEnhancer\TaskbarEnhancer\bin\Debug\OpenUVIK.pdb
+C:\Users\NITRO\source\repos\TaskbarEnhancer\TaskbarEnhancer\bin\Debug\OpenUVIK.exe.config
+C:\Users\NITRO\source\repos\TaskbarEnhancer\TaskbarEnhancer\obj\Debug\TaskbarEnhancer.csproj.AssemblyReference.cache
+C:\Users\NITRO\source\repos\TaskbarEnhancer\TaskbarEnhancer\obj\Debug\TaskbarEnhancer.csproj.CoreCompileInputs.cache
+C:\Users\NITRO\source\repos\TaskbarEnhancer\TaskbarEnhancer\obj\Debug\TaskbarEnhancer.csproj.CopyComplete
+C:\Users\NITRO\source\repos\TaskbarEnhancer\TaskbarEnhancer\obj\Debug\TaskbarEnhancer.dll
+C:\Users\NITRO\source\repos\TaskbarEnhancer\TaskbarEnhancer\obj\Debug\TaskbarEnhancer.pdb
