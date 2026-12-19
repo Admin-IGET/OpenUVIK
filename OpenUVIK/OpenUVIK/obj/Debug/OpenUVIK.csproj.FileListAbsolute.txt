@@ -1,0 +1,10 @@
+C:\Users\NITRO\source\repos\OpenUVIK\OpenUVIK\bin\Debug\OpenUVIK.exe.config
+C:\Users\NITRO\source\repos\OpenUVIK\OpenUVIK\bin\Debug\OpenUVIK.exe
+C:\Users\NITRO\source\repos\OpenUVIK\OpenUVIK\bin\Debug\OpenUVIK.pdb
+C:\Users\NITRO\source\repos\OpenUVIK\OpenUVIK\obj\Debug\OpenUVIK.Background.resources
+C:\Users\NITRO\source\repos\OpenUVIK\OpenUVIK\obj\Debug\OpenUVIK.Properties.Resources.resources
+C:\Users\NITRO\source\repos\OpenUVIK\OpenUVIK\obj\Debug\OpenUVIK.UvikPanel.resources
+C:\Users\NITRO\source\repos\OpenUVIK\OpenUVIK\obj\Debug\OpenUVIK.csproj.GenerateResource.cache
+C:\Users\NITRO\source\repos\OpenUVIK\OpenUVIK\obj\Debug\OpenUVIK.csproj.CoreCompileInputs.cache
+C:\Users\NITRO\source\repos\OpenUVIK\OpenUVIK\obj\Debug\OpenUVIK.exe
+C:\Users\NITRO\source\repos\OpenUVIK\OpenUVIK\obj\Debug\OpenUVIK.pdb
